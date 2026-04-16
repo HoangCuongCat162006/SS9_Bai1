@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout Page</title>
+</head>
+<body>
+<h1>Trang thanh toán</h1>
+
+<p th:text="${message}"></p>
+<p>Số lượng sản phẩm: <span th:text="${cartSize}"></span></p>
+
+<h3>Danh sách sản phẩm trong giỏ:</h3>
+<ul>
+    <li th:each="item : ${cartItems}" th:text="${item}"></li>
+</ul>
+</body>
+</html>
